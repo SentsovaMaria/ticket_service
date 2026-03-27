@@ -1,0 +1,5 @@
+OBJECT_ALREADY_EXISTS ="Объект {value} уже существует"
+OBJECT_NOT_FOUND = "Объект {value} не найден."
+VALIDATION_ERROR = "Недопустимый формат входящих данных"
+SERVER_ERROR = "Внутренняя ошибка сервера"
+UPDATE_FIELD_REQUIRED = "Нужно указать хотя бы одно поле для обновления"

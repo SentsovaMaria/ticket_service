@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+build/
+dist/
+
+# Environment & Secrets
+.env
+*.local
+
+# Docker
+.dockerignore
+*.log
+pgdata/
+db_data/
+.docker_volumes/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
